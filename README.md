@@ -1,4 +1,8 @@
-# Point of Sale
+# Ember & Oak — VYLINO restaurant showcase
+
+A modified showcase of [Adminium Point of Sale](https://github.com/Adminiumjs/point-of-sale), retaining the AGPL-3.0-only licence and original sample venue. Set `VITE_VYLINO_SHOWCASE=true` for the branded restaurant website and direct demo navigation; no backend credentials. Public source and licence links appear on the showcase and terminal. No actual orders, payments, or communications. VYLINO offers customisation services, not exclusive ownership of upstream code.
+
+## Upstream documentation
 
 A complete, open-source **point-of-sale** example for cafes and restaurants — staff login, floor plan, order building with modifiers, split payments, a simulated card reader, receipts, and a kitchen display. Built with Vite + React + TypeScript, no backend required: it runs entirely on built-in demo data.
 

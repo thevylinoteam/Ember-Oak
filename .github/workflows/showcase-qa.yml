@@ -1,0 +1,22 @@
+name: Ember Oak showcase quality gate
+on:
+  push:
+    branches: ['vylino/**']
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  showcase:
+    runs-on: ubuntu-latest
+    env:
+      VITE_VYLINO_SHOWCASE: "true"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: test -f dist/index.html && test -f dist/LICENSE.txt && test -f dist/_headers && grep -q 'noindex' dist/index.html
+      - run: npx vitest run src/state/calc.test.ts src/data/demoShop.test.ts src/demoBridge.test.ts
