@@ -1,0 +1,3 @@
+# Release checks
+
+AGPL-3.0-only: public corresponding source and licence offered in UI; original upstream code and notices retained. Sample venue remains Daybreak Coffee; Ember & Oak is showcase branding, not real restaurant. No live backend. Public menu uses upstream catalogue; image rights require separate verification before reuse. Pending browser QA: responsive homepage, filters, PIN and drawer, ordering/modifiers, simulated cash/card, kitchen, reservations, refunds, reports, role controls, reset and source access. Full back-office requires separate server and is not included in static deployment.

@@ -1,0 +1,9 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+[build.environment]
+  NODE_VERSION = "22"
+  VITE_VYLINO_SHOWCASE = "true"
+  VITE_ADMINIUM_SURFACE_SIDE = ""
+  VITE_ADMINIUM_API_BASE_URL = ""
+  VITE_ADMINIUM_PUBLISHABLE_KEY = ""

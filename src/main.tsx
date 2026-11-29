@@ -523,10 +523,12 @@ async function boot(): Promise<void> {
   const named = appName();
   if (named !== null) document.title = named;
 
+  const Showcase = DEMO && import.meta.env.VITE_VYLINO_SHOWCASE === 'true'
+    ? (await import('./showcase/Showcase')).Showcase : null;
   createRoot(mount).render(
     <StrictMode>
       <I18nProvider>
-        <App />
+        {Showcase ? <Showcase App={App} /> : <App />}
       </I18nProvider>
     </StrictMode>,
   );
